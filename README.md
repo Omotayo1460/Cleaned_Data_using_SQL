@@ -46,8 +46,8 @@ WHERE row_num = 1;
 ```
 
 🎯 Business Impact & Value Delivered
-By transforming unorganized tracking files into an optimized relational database schema, this project ensures business teams have a reliable, single source of truth[cite: 1, 2]. Data ingestion latency is minimized, report rendering is accelerated, and underlying data integrity errors are completely removed at the database layer before ever reaching visual reporting tools like Excel or Looker Studio[cite: 1].
+By transforming unorganized tracking files into an optimized relational database schema, this project ensures business teams have a reliable, single source of truth. Data ingestion latency is minimized, report rendering is accelerated, and underlying data integrity errors are completely removed at the database layer before ever reaching visual reporting tools like Excel or Looker Studio.
 📬 Contact & Collaboration
-Developer: Muideen Abiodun Ogunlowo[cite: 1, 2]
-Email: ogunlowomuideenabiodun@gmail.com[cite: 1, 2]
-Timezone: Fully aligned with UK & Central European Time (Zero Timezone Friction)[cite: 1]
+Developer: Muideen Abiodun Ogunlowo.
+Email: ogunlowomuideenabiodun@gmail.com
+Timezone: Fully aligned with UK & Central European Time (Zero Timezone Friction).
