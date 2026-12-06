@@ -15,7 +15,7 @@ This repository contains a production-grade relational database portfolio focuse
 
 * **Pristine Data Cleaning & Validation:** Engineered automated scripts to identify and isolate null configurations, clean inconsistent data types, and validate source transaction records before structural ingestion.
 * **Query Optimization & Architecture:** Programmed performance-tuned queries using CTEs and window functions to compute moving metrics, accelerating baseline execution performance[cite: 1].
-* **Schema Design & ERD Alignment:** Structured a clean relational model that enforces data isolation principles, significantly reducing data redundancy across tables[cite: 1].
+* **Schema Design & ERD Alignment:** Structured a clean relational model that enforces data isolation principles, significantly reducing data redundancy across tables.
 
 ---
 
