@@ -22,7 +22,7 @@ This repository contains a production-grade relational database portfolio focuse
 ## 📈 Sample SQL Implementation Blueprint
 
 ```sql
--- Example: Using CTEs and Window Functions for Data Deduplication, Data Standardization , nulls handling, lookup & Operational Audits.
+-- Using CTEs and Window Functions for Data Deduplication, Data Standardization , nulls handling, lookup & Operational Audits.
 WITH cleaning_process AS(
 SELECT
 transaction_id,
